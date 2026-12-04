@@ -23,7 +23,6 @@
       document.body.classList.toggle("sidebar-open");
     } else if (action === "logout") {
       sessionStorage.removeItem("justice-ai-demo");
-      sessionStorage.removeItem("justice-ai-demo-created-cases");
       localStorage.removeItem("justice-ai-demo");
       location.href = "login.html";
     } else if (action === "notifications") {

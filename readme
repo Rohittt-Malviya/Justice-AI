@@ -39,6 +39,6 @@ The sign-in is a local visual simulation only and does not provide authenticatio
 
 - All people, cases, courts, hearings, legal references, judgment records, scores, and findings are fictional. Nothing is a real court record, precedent, legal conclusion, or legal advice.
 - AI output, document indexing, and upload progress are scripted demonstrations. Selected files are not uploaded or retained after the page session.
-- Case creation is kept in tab-scoped `sessionStorage` until sign-out or the tab session ends; document uploads remain in page memory only. There is no backend, database, external API, OCR, or real AI.
+- Case creation and other interactive changes are temporary; there is no persistence, backend, database, external API, OCR, or real AI.
 - The report is a simple browser preview/print view, not a validated legal document.
 - The prototype has not undergone production security, accessibility, or legal review. Prototype approval is required before any separate future project phase is considered.

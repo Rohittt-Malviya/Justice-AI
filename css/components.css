@@ -4,7 +4,6 @@
 .panel-title h2, .panel-title h3 { margin: 0; color: var(--navy-950); font-family: Georgia, "Times New Roman", serif; font-size: 17px; font-weight: 500; }
 .panel-title p { margin: 4px 0 0; color: var(--muted); font-size: 11px; }
 .btn { display: inline-flex; min-height: 37px; align-items: center; justify-content: center; gap: 8px; padding: 0 14px; border: 1px solid transparent; cursor: pointer; font-size: 12px; font-weight: 600; transition: background .15s, color .15s, border-color .15s; }
-.btn:disabled { opacity: .58; cursor: wait; }
 .btn-primary { color: #fff; background: var(--navy-900); }
 .btn-primary:hover { background: var(--navy-700); }
 .btn-secondary { border-color: #d6dce2; color: var(--navy-900); background: #fff; }
@@ -37,7 +36,7 @@
 .case-name { color: var(--navy-950); font-size: 12px; font-weight: 600; }
 .case-number { display: block; margin-top: 3px; color: #8a949f; font-size: 10px; }
 .filters { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; margin-bottom: 15px; }
-.field, .select-field { max-width: 100%; height: 37px; padding: 0 11px; border: 1px solid #dfe4e8; border-radius: 0; color: var(--ink); background: #fff; font-size: 11px; }
+.field, .select-field { height: 37px; padding: 0 11px; border: 1px solid #dfe4e8; border-radius: 0; color: var(--ink); background: #fff; font-size: 11px; }
 .field { min-width: 200px; }
 .field::placeholder { color: #9aa3ad; }
 .toolbar-spacer { flex: 1; }
@@ -57,8 +56,8 @@
 .date-month { color: var(--gold); font-size: 8px; font-weight: 700; letter-spacing: 1px; }
 .date-day { color: var(--navy-950); font-family: Georgia, serif; font-size: 18px; line-height: 1.1; }
 .row-main { min-width: 0; flex: 1; }
-.row-title { display: block; overflow: hidden; color: var(--navy-950); font-size: 11px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
-.row-meta { display: block; min-width: 0; margin-top: 3px; color: var(--muted); font-size: 10px; }
+.row-title { overflow: hidden; color: var(--navy-950); font-size: 11px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+.row-meta { margin-top: 3px; color: var(--muted); font-size: 10px; }
 .activity-mark { display: grid; width: 29px; height: 29px; flex: 0 0 29px; place-items: center; color: var(--navy-700); background: var(--blue-soft); font-size: 8px; font-weight: 700; }
 .activity-mark.gold { color: #8a6835; background: var(--gold-soft); }
 .activity-mark.green { color: var(--green); background: var(--green-soft); }
@@ -119,7 +118,6 @@
 .chat-message { max-width: 84%; padding: 12px 14px; border: 1px solid var(--line); color: #53606d; background: #fff; font-size: 11px; }
 .chat-message.user { align-self: flex-end; border-color: #d9e1e9; color: var(--navy-900); background: #f0f4f8; }
 .chat-label { margin-bottom: 5px; color: var(--gold); font-size: 8px; font-weight: 700; letter-spacing: 1px; }
-.chat-loading { color: var(--muted); font-style: italic; }
 .chat-compose { display: flex; gap: 8px; padding: 13px; border-top: 1px solid var(--line); }
 .chat-compose input { min-width: 0; flex: 1; }
 .suggestion-list { display: grid; gap: 8px; }
