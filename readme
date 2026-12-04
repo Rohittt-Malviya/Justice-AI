@@ -1,0 +1,41 @@
+# JUSTICE AI ⚖️
+
+### From Complex Case Files to Clear Legal Intelligence.
+
+Justice AI is a proposed AI-powered legal intelligence platform focused on simplifying the analysis of Indian court case documents.
+
+The project aims to provide a unified interface for case analysis, statement comparison, hearing timeline management, legal research, and similar judgment comparison.
+
+## Current Development Stage
+
+**Frontend Prototype — Under Development**
+
+Built using:
+- HTML5
+- CSS3
+- Vanilla JavaScript
+
+The current version uses fictional demonstration data and simulated AI functionality to showcase the proposed user experience.
+
+## Planned Features
+
+- Legal case management dashboard.
+- Court document management interface.
+- AI-powered case analysis interface.
+- Witness and party statement comparison.
+- Chronological hearing timeline.
+- Similar judgment comparison.
+- Interactive legal assistant.
+- Case analysis report generation.
+
+## Future Development
+
+Following prototype approval, the project is planned to expand into a complete application with a Java Spring Boot backend, secure PostgreSQL database, document processing, AI integration, and Indian legal judgment research capabilities.
+
+## Disclaimer
+
+Justice AI is an experimental development project. The current prototype does not perform actual legal analysis, retrieve verified court records, or provide legal advice. All demonstration data is fictional.
+
+**Project:** Justice AI  
+**Category:** Legal Technology / Artificial Intelligence  
+**Current Stack:** HTML, CSS, JavaScript
