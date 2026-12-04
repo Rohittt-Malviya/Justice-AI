@@ -1,41 +1,44 @@
-# JUSTICE AI ⚖️
+# JUSTICE AI
 
-### From Complex Case Files to Clear Legal Intelligence.
+**From Complex Case Files to Clear Legal Intelligence.**
 
-Justice AI is a proposed AI-powered legal intelligence platform focused on simplifying the analysis of Indian court case documents.
+Justice AI is a frontend-only legal technology concept prototype for stakeholder review. It uses HTML, CSS, vanilla JavaScript, and fictional sample data. No production service or legal analysis is connected.
 
-The project aims to provide a unified interface for case analysis, statement comparison, hearing timeline management, legal research, and similar judgment comparison.
+## Frontend implementation plan
 
-## Current Development Stage
+1. **Page hierarchy:** sign-in → dashboard; the shared workspace then links to case management, a selected case workspace, documents, AI analysis, statement comparison, hearings, similar judgments, assistant, and reports.
+2. **Navigation flow:** persistent sidebar links between workspace pages; case rows and case selectors open the chosen case; workspace tabs switch between the case's related sections.
+3. **UI components:** shared sidebar/top bar, page heading, statistic cards, tables, filters, tabs, document rows, timeline, notices, modal, toast, report preview, and chat messages.
+4. **Design system:** institutional navy and white, muted greys, restrained gold accents, serif editorial headings, compact sans-serif interface text, square corners, consistent borders, and responsive layouts.
+5. **Mock data:** `js/mock-data.js` contains fictional cases, sample documents, hearing events, statements, analysis, judgment comparisons, activity, and reports. All records are marked and described as fictional.
+6. **Interaction flow:** simulated local sign-in; case search/filter/create; workspace tabs; local-only file selection with simulated progress and preview; predefined AI output; statement comparison; hearing navigation; prompt-based assistant; and printable report previews.
+7. **File structure:** each requested view is a static HTML entry point; shared styles live in `css/`; page rendering and behavior live in `js/`; no build system or dependencies are required.
 
-**Frontend Prototype — Under Development**
+## Run locally
 
-Built using:
-- HTML5
-- CSS3
-- Vanilla JavaScript
+Open `index.html` in a browser. It opens the local sign-in page. Alternatively open `login.html` directly.
 
-The current version uses fictional demonstration data and simulated AI functionality to showcase the proposed user experience.
+**Demo credentials**
+- Email: `demo@justice.ai`
+- Password: `JusticeDemo2026!`
 
-## Planned Features
+The sign-in is a local visual simulation only and does not provide authentication or security.
 
-- Legal case management dashboard.
-- Court document management interface.
-- AI-powered case analysis interface.
-- Witness and party statement comparison.
-- Chronological hearing timeline.
-- Similar judgment comparison.
-- Interactive legal assistant.
-- Case analysis report generation.
+## Completed interactions
 
-## Future Development
+- Sidebar navigation, active-page indicators, responsive menu, global case search, and case-specific workspace selection.
+- Searchable/filterable case list and a modal to add a fictional case for the current page session.
+- Workspace tabs for overview, documents, analysis, statements, hearing history, and judgment comparisons.
+- Local file browse/drop, category selection, simulated processing progress, document list updates, and sample preview.
+- Simulated analysis progress with predefined content; side-by-side statement selection; past/next hearing navigation.
+- Predefined assistant replies from prompt chips or typed questions.
+- Report preview modal and browser print action.
+- Demo login, incorrect-credential feedback, password-help modal, notifications feedback, and sign-out.
 
-Following prototype approval, the project is planned to expand into a complete application with a Java Spring Boot backend, secure PostgreSQL database, document processing, AI integration, and Indian legal judgment research capabilities.
+## Prototype limitations
 
-## Disclaimer
-
-Justice AI is an experimental development project. The current prototype does not perform actual legal analysis, retrieve verified court records, or provide legal advice. All demonstration data is fictional.
-
-**Project:** Justice AI  
-**Category:** Legal Technology / Artificial Intelligence  
-**Current Stack:** HTML, CSS, JavaScript
+- All people, cases, courts, hearings, legal references, judgment records, scores, and findings are fictional. Nothing is a real court record, precedent, legal conclusion, or legal advice.
+- AI output, document indexing, and upload progress are scripted demonstrations. Selected files are not uploaded or retained after the page session.
+- Case creation and other interactive changes are temporary; there is no persistence, backend, database, external API, OCR, or real AI.
+- The report is a simple browser preview/print view, not a validated legal document.
+- The prototype has not undergone production security, accessibility, or legal review. Prototype approval is required before any separate future project phase is considered.
