@@ -25,7 +25,7 @@
   body.sidebar-open .nav-link { justify-content: flex-start; padding: 0 11px; border-left: 2px solid transparent; }
   body.sidebar-open .nav-link.active { border-left-color: #c6a66f; box-shadow: none; }
   body.sidebar-open .sidebar-user { justify-content: flex-start; padding: 14px 8px 0; }
-  .grid-main-aside, .chat-wrap { grid-template-columns: 1fr; }
+  .grid-main-aside, .chat-wrap { grid-template-columns: minmax(0, 1fr); }
   .chat-sidebar { order: -1; }
   .suggestion-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
@@ -54,6 +54,9 @@
   .stat-value { font-size: 25px; }
   .quick-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .panel-pad { padding: 14px; }
+  .panel-title { flex-wrap: wrap; }
+  .panel-title > * { min-width: 0; }
+  .badge { white-space: normal; }
   .filters { align-items: stretch; }
   .filters .field { min-width: 100%; }
   .filters .select-field { flex: 1; min-width: 130px; }
@@ -70,4 +73,10 @@
   .login-form-area { padding: 34px 23px 45px; }
   .modal-form { grid-template-columns: 1fr; }
   .form-group.full { grid-column: auto; }
+}
+@media (max-width: 360px) {
+  .topbar { gap: 4px; padding: 0 8px; }
+  .topbar-left, .topbar-right { gap: 5px; }
+  .global-search { width: 108px; padding: 0 7px; }
+  .top-action { width: 28px; height: 28px; }
 }
